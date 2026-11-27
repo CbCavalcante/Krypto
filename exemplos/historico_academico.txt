@@ -1,0 +1,10 @@
+HISTORICO ACADEMICO FICTICIO - SEM DADOS PESSOAIS REAIS
+Instituicao: Instituicao de Ensino Modelo
+Curso: Ciencia da Computacao
+Estudante: Joao Exemplo (RA: 000000-0)
+
+Disciplina                          | Nota | Situacao
+------------------------------------|------|----------
+Seguranca da Informacao             | 9.5  | Aprovado
+Redes de Computadores               | 9.0  | Aprovado
+Estruturas de Dados                 | 8.8  | Aprovado
