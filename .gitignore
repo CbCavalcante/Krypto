@@ -1,0 +1,12 @@
+# Enunciado do trabalho (não incluir no repositório de entrega)
+*.pdf
+
+# Binários e artefatos de build/teste
+seguranca
+seguranca.exe
+*.test
+*.out
+
+# Chaves e assinaturas geradas manualmente na raiz
+*.pem
+*.sig
