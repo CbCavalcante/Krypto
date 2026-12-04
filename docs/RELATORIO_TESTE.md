@@ -1,13 +1,13 @@
 # Relatório de Validação Cruzada (Etapa 2)
 
 **Disciplina:** Segurança da Informação, IFAM, turma V
-**Grupo avaliador ([CONFIRMAR: Grupo 08]):** Cauã Bernardo Cavalcante Saraiva, Washington da Cunha e Gabriel Yepez
-**Repositório avaliador:** [CONFIRMAR: https://github.com/ferreiraashi/Krypto]
+**Grupo avaliador (Grupo 8):** Cauã Bernardo Cavalcante Saraiva, Washington da Cunha e Gabriel Yepez
+**Repositório avaliador:** [https://github.com/CbCavalcante/Krypto]
 **Grupo avaliado:** Luís Phillipe Ruiz Gama, Larissa Ribeiro Savino e Mariane dos Santos Oliveira
 **Repositório avaliado:** https://github.com/lpruiz1/seguranca-grupo-luis-larissa-mariane
 **Versão testada:** commit `6808531f4696c2b1b9535deef0622f35061b46df` (`6808531`)
 **Ferramenta avaliada:** `src/seguranca.py`
-**Data dos testes:** 04/12/2026
+**Data dos testes:** 03/12/2026
 **Ambiente:** Windows 11 (Git Bash / MINGW64), Python 3.15.2, `cryptography` e `pytest` 9.2.0 instalados via `requirements.txt` em ambiente virtual (`venv`) novo criado conforme o README. Para conferir os resultados usamos referências independentes (`sha256sum`) e a implementação da ferramenta do nosso grupo para interoperabilidade.
 
 ## 1. Resultado geral
